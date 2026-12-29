@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "three-vr-ui",
+    "tagline": "Librería de UI 3D y WebXR para Three.js",
+    "description": "Librería minimalista en TypeScript para crear Flexbox 3D, Grid 2D, texto MSDF, estados interactivos y teclados virtuales en Three.js y WebXR."
+  },
+  "nav": {
+    "docs": "Documentación",
+    "examples": "Ejemplos",
+    "api": "Referencia API",
+    "search": "Buscar en la documentación...",
+    "github": "GitHub",
+    "npm": "npm",
+    "language": "Idioma",
+    "theme": "Cambiar tema",
+    "menu": "Abrir menú"
+  },
+  "hero": {
+    "title": "Una librería para UI en VR",
+    "subtitle": "Crea texto MSDF nítido, Flexbox 3D, paneles Grid 2D, transiciones fluidas de estado y teclados virtuales directamente en cualquier escena de Three.js, sin dependencias en tiempo de ejecución.",
+    "getStarted": "Comenzar",
+    "exploreExamples": "Ejemplos 3D en vivo",
+    "interactiveHint": "Canvas 3D interactivo · Arrastra para orbitar · Haz clic en las pestañas"
+  },
+  "home": {
+    "highlightsTitle": "Diseñado para WebXR a 90/120 FPS",
+    "highlightsSubtitle": "Arquitectura moderna en TypeScript pensada para máxima nitidez visual, layout predecible y cero recolección de basura por fotograma.",
+    "highlights": {
+      "layoutTitle": "Flexbox 3D y Grid 2D",
+      "layoutDesc": "Motor O(N) de dos pasadas con soporte para Flexbox, tracks Grid 2D (fr, auto, minmax), spans, gaps, auto-ajuste intrínseco e InlineBlock.",
+      "perfTitle": "Zero-GC y Capas Coplanares",
+      "perfDesc": "Geometría Frame compartida, reutilización TypedArray para texto MSDF y polygonOffset jerárquico que elimina z-fighting y paralaje.",
+      "interactionTitle": "Listo para Desktop y WebXR",
+      "interactionDesc": "InteractionManager integrado para puntero, táctil y rayos XR, además de transiciones suaves con Easings y UIContext aislado.",
+      "keyboardTitle": "Teclado Virtual Modular",
+      "keyboardDesc": "Subpath tree-shakeable three-vr-ui/keyboard con mapas de idioma enchufables e íconos personalizados.",
+      "colorTitle": "Gestión de Color Three.js r152+",
+      "colorDesc": "Salida sRGB precisa para colores, gradientes, bordes y texturas sin dependencias externas.",
+      "aiTitle": "Preparado para Agentes IA",
+      "aiDesc": "Incluye llms.txt y un Agent Skill oficial para que tus asistentes generen código preciso de three-vr-ui desde el primer intento."
+    },
+    "installTitle": "Listo en segundos",
+    "installSubtitle": "Instala three-vr-ui junto a three (>= 0.160.0) y monta tu primer panel espacial.",
+    "featuredTitle": "Demos 3D Interactivos",
+    "featuredSubtitle": "Cada demo corre en vivo con WebGL y three-vr-ui {version}. Inspecciona el código fuente o abre la galería completa.",
+    "viewAllExamples": "Ver todos los ejemplos"
+  },
+  "docs": {
+    "onThisPage": "En esta página",
+    "editOnGithub": "Editar esta página en GitHub",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "fallbackTitle": "Traducción en progreso",
+    "fallbackBody": "Esta página aún no ha sido traducida y se muestra temporalmente en inglés.",
+    "categories": {
+      "guide": "Guías",
+      "advanced": "Arquitectura y VR",
+      "reference": "Referencia"
+    }
+  },
+  "demo": {
+    "resetCamera": "Restablecer cámara",
+    "toggleBackdrop": "Cambiar fondo 3D",
+    "showCode": "Código",
+    "hideCode": "Ocultar código",
+    "openFull": "Vista completa",
+    "copyCode": "Copiar código",
+    "copied": "¡Copiado!",
+    "loading": "Cargando escena 3D...",
+    "dragHint": "Arrastra para orbitar · Rueda para zoom",
+    "webglErrorTitle": "Vista previa WebGL no disponible",
+    "webglErrorBody": "Tu navegador no pudo inicializar un contexto WebGL para esta demo. Puedes inspeccionar el código TypeScript completo debajo."
+  },
+  "examples": {
+    "title": "Ejemplos 3D Interactivos",
+    "subtitle": "Escenas en vivo creadas específicamente para esta documentación con three-vr-ui {version}: desde paneles Grid 2D hasta tipografía MSDF y teclados virtuales.",
+    "all": "Todos",
+    "categories": {
+      "layout": "Flexbox",
+      "grid": "Grid 2D",
+      "typography": "Tipografía",
+      "interactivity": "Interactividad",
+      "keyboard": "Teclado",
+      "styling": "Estilos"
+    },
+    "openDemo": "Abrir demo interactiva",
+    "backToGallery": "Volver a todos los ejemplos",
+    "sourceCode": "Código fuente TypeScript",
+    "items": {
+      "hero-spatial-hud": {
+        "title": "HUD Espacial Interactivo",
+        "description": "Interfaz VR flotante multipanel con pestañas interactivas, insignia de estado y transiciones suaves con Easings."
+      },
+      "quick-start-card": {
+        "title": "Panel de Inicio Rápido",
+        "description": "Tarjeta de bienvenida minimalista que muestra FontLibrary.loadFont(), Block, Text y update()."
+      },
+      "flexbox-media-bar": {
+        "title": "Barra Multimedia Flexbox",
+        "description": "Barra horizontal de controles espaciales demostrando contentDirection, justifyContent, alignItems, gap y flexGrow."
+      },
+      "grid-control-deck": {
+        "title": "Panel de Control Grid 2D",
+        "description": "Cabina VR construida con display: 'grid', tracks fraccionales, spans de columnas y rowGap/columnGap."
+      },
+      "states-switcher": {
+        "title": "Estados Interactivos y Easings",
+        "description": "Selector de tres modos impulsado por InteractionManager, setupState, setState y Easings.easeInOutQuad."
+      },
+      "typography-badge": {
+        "title": "Tipografía MSDF e InlineBlock",
+        "description": "Alineación, kerning y espaciado de texto MSDF combinados con insignias InlineBlock en línea."
+      },
+      "spatial-keyboard": {
+        "title": "Teclado Virtual Espacial",
+        "description": "Campo de búsqueda conectado en tiempo real al componente modular three-vr-ui/keyboard."
+      },
+      "gradients-clip": {
+        "title": "Gradientes, Bordes y Clipping",
+        "description": "Tarjeta visual que combina backgroundGradient, bordes redondeados y recorte con hiddenOverflow."
+      }
+    }
+  },
+  "footer": {
+    "license": "Publicado bajo la licencia MIT.",
+    "builtWith": "Construido con Nuxt y three-vr-ui"
+  }
+}

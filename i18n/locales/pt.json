@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "three-vr-ui",
+    "tagline": "Biblioteca de UI 3D e WebXR para Three.js",
+    "description": "Biblioteca minimalista em TypeScript para criar Flexbox 3D, Grid 2D, texto MSDF, estados interativos e teclados virtuais no Three.js e WebXR."
+  },
+  "nav": {
+    "docs": "Documentação",
+    "examples": "Exemplos",
+    "api": "Referência API",
+    "search": "Pesquisar documentação...",
+    "github": "GitHub",
+    "npm": "npm",
+    "language": "Idioma",
+    "theme": "Alternar tema",
+    "menu": "Abrir menu"
+  },
+  "hero": {
+    "title": "Uma biblioteca para UI em VR",
+    "subtitle": "Crie texto MSDF nítido, Flexbox 3D, dashboards Grid 2D, transições suaves de estado e teclados virtuais diretamente em qualquer cena Three.js — sem dependências em tempo de execução.",
+    "getStarted": "Começar",
+    "exploreExamples": "Exemplos 3D ao vivo",
+    "interactiveHint": "Canvas 3D interativo · Arraste para orbitar · Clique nas abas"
+  },
+  "home": {
+    "highlightsTitle": "Feito para WebXR a 90/120 FPS",
+    "highlightsSubtitle": "Arquitetura moderna em TypeScript projetada para nitidez visual, layout previsível e zero coleta de lixo por quadro.",
+    "highlights": {
+      "layoutTitle": "Flexbox 3D e Grid 2D",
+      "layoutDesc": "Motor O(N) em duas passagens com Flexbox, tracks Grid 2D (fr, auto, minmax), spans, gaps, auto-dimensionamento e InlineBlock.",
+      "perfTitle": "Zero-GC e Camadas Coplanares",
+      "perfDesc": "Geometria Frame compartilhada, reutilização TypedArray para texto MSDF e polygonOffset hierárquico sem z-fighting nem paralaxe.",
+      "interactionTitle": "Pronto para Desktop e WebXR",
+      "interactionDesc": "InteractionManager nativo para ponteiro, toque e raios XR, além de transições suaves com Easings e UIContext isolado.",
+      "keyboardTitle": "Teclado Virtual Modular",
+      "keyboardDesc": "Subpath tree-shakeable three-vr-ui/keyboard com mapas de idioma plugáveis e ícones personalizados.",
+      "colorTitle": "Gerenciamento de Cores Three.js r152+",
+      "colorDesc": "Saída sRGB precisa para cores, gradientes, bordas e texturas sem dependências externas.",
+      "aiTitle": "Pronto para Agentes de IA",
+      "aiDesc": "Inclui llms.txt e uma Agent Skill oficial para assistentes gerarem código preciso de three-vr-ui imediatamente."
+    },
+    "installTitle": "Pronto em segundos",
+    "installSubtitle": "Instale three-vr-ui junto com three (>= 0.160.0) e monte seu primeiro painel espacial.",
+    "featuredTitle": "Demos 3D Interativos",
+    "featuredSubtitle": "Cada demo roda ao vivo em WebGL com three-vr-ui {version}. Inspecione o código-fonte ou abra a galeria completa.",
+    "viewAllExamples": "Ver todos os exemplos"
+  },
+  "docs": {
+    "onThisPage": "Nesta página",
+    "editOnGithub": "Editar esta página no GitHub",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "fallbackTitle": "Tradução em andamento",
+    "fallbackBody": "Esta página ainda não foi traduzida e está sendo exibida em inglês.",
+    "categories": {
+      "guide": "Guias",
+      "advanced": "Arquitetura e VR",
+      "reference": "Referência"
+    }
+  },
+  "demo": {
+    "resetCamera": "Redefinir câmera",
+    "toggleBackdrop": "Alternar fundo 3D",
+    "showCode": "Código",
+    "hideCode": "Ocultar código",
+    "openFull": "Tela cheia",
+    "copyCode": "Copiar código",
+    "copied": "Copiado!",
+    "loading": "Carregando cena 3D...",
+    "dragHint": "Arraste para orbitar · Role para zoom",
+    "webglErrorTitle": "Prévia WebGL indisponível",
+    "webglErrorBody": "Seu navegador não conseguiu inicializar um contexto WebGL para esta demo. Você ainda pode ver o código TypeScript abaixo."
+  },
+  "examples": {
+    "title": "Exemplos 3D Interativos",
+    "subtitle": "Cenas criadas especialmente para esta documentação com three-vr-ui {version} — de painéis Grid 2D a tipografia MSDF e teclados virtuais.",
+    "all": "Todos",
+    "categories": {
+      "layout": "Flexbox",
+      "grid": "Grid 2D",
+      "typography": "Tipografia",
+      "interactivity": "Interatividade",
+      "keyboard": "Teclado",
+      "styling": "Estilos"
+    },
+    "openDemo": "Abrir demo interativa",
+    "backToGallery": "Voltar para todos os exemplos",
+    "sourceCode": "Código-fonte TypeScript",
+    "items": {
+      "hero-spatial-hud": {
+        "title": "HUD Espacial Interativo",
+        "description": "Interface VR flutuante com abas interativas, selo de status e transições suaves com Easings."
+      },
+      "quick-start-card": {
+        "title": "Painel de Início Rápido",
+        "description": "Cartão minimalista demonstrando FontLibrary.loadFont(), Block, Text e update()."
+      },
+      "flexbox-media-bar": {
+        "title": "Barra Multimídia Flexbox",
+        "description": "Barra horizontal de controles espaciais com contentDirection, justifyContent, alignItems, gap e flexGrow."
+      },
+      "grid-control-deck": {
+        "title": "Painel de Controle Grid 2D",
+        "description": "Cockpit VR construído com display: 'grid', tracks fracionários, spans de coluna e rowGap/columnGap."
+      },
+      "states-switcher": {
+        "title": "Estados Interativos e Easings",
+        "description": "Seletor de três modos com InteractionManager, setupState, setState e Easings.easeInOutQuad."
+      },
+      "typography-badge": {
+        "title": "Tipografia MSDF e InlineBlock",
+        "description": "Alinhamento, kerning e espaçamento de texto MSDF combinados com selos InlineBlock."
+      },
+      "spatial-keyboard": {
+        "title": "Teclado Virtual Espacial",
+        "description": "Campo de busca integrado em tempo real ao componente modular three-vr-ui/keyboard."
+      },
+      "gradients-clip": {
+        "title": "Gradientes, Bordas e Recorte",
+        "description": "Cartão combinando backgroundGradient, bordas arredondadas e recorte com hiddenOverflow."
+      }
+    }
+  },
+  "footer": {
+    "license": "Distribuído sob a licença MIT.",
+    "builtWith": "Feito com Nuxt e three-vr-ui"
+  }
+}

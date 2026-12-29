@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "three-vr-ui",
+    "tagline": "3D & WebXR UI library for Three.js",
+    "description": "Minimalist TypeScript library for building 3D Flexbox, 2D Grid, MSDF text, interactive states, and virtual keyboards in Three.js and WebXR."
+  },
+  "nav": {
+    "docs": "Docs",
+    "examples": "Examples",
+    "api": "API Reference",
+    "search": "Search docs...",
+    "github": "GitHub",
+    "npm": "npm",
+    "language": "Language",
+    "theme": "Toggle theme",
+    "menu": "Open menu"
+  },
+  "hero": {
+    "title": "A library for VR UI",
+    "subtitle": "Build crisp MSDF text, 3D Flexbox, 2D Grid dashboards, smooth state transitions, and virtual keyboards directly inside any Three.js scene — with zero runtime dependencies.",
+    "getStarted": "Get Started",
+    "exploreExamples": "Live 3D Examples",
+    "interactiveHint": "Interactive 3D canvas · Drag to orbit · Click tabs"
+  },
+  "home": {
+    "highlightsTitle": "Built for 90/120 FPS WebXR",
+    "highlightsSubtitle": "Modernized TypeScript architecture engineered for crisp visuals, predictable layout, and zero per-frame garbage collection.",
+    "highlights": {
+      "layoutTitle": "3D Flexbox & 2D Grid",
+      "layoutDesc": "Two-pass O(N) engine supporting Flexbox, CSS-style 2D Grid tracks (fr, auto, minmax), spans, gaps, intrinsic sizing, and InlineBlock.",
+      "perfTitle": "Zero-GC & Coplanar Layers",
+      "perfDesc": "Shared Frame geometry, TypedArray MSDF text reuse, and depth-layered polygonOffset eliminate z-fighting and parallax.",
+      "interactionTitle": "Desktop & WebXR Ready",
+      "interactionDesc": "Built-in InteractionManager for pointer, touch, and XR rays, plus smooth Easings transitions and isolated UIContext.",
+      "keyboardTitle": "Modular Virtual Keyboard",
+      "keyboardDesc": "Tree-shakeable three-vr-ui/keyboard subpath with pluggable language keymaps and custom key icons.",
+      "colorTitle": "Three.js r152+ Color Management",
+      "colorDesc": "Accurate sRGB output for colors, gradients, borders, and textures with zero runtime dependencies.",
+      "aiTitle": "AI-Agent Ready",
+      "aiDesc": "Ships with llms.txt and an official Agent Skill so coding assistants write accurate three-vr-ui code out of the box."
+    },
+    "installTitle": "Up and running in seconds",
+    "installSubtitle": "Install three-vr-ui alongside three (>= 0.160.0) and mount your first spatial panel.",
+    "featuredTitle": "Interactive 3D Demos",
+    "featuredSubtitle": "Every demo runs live in WebGL with three-vr-ui {version}. Inspect the source code or open the full gallery.",
+    "viewAllExamples": "View all examples"
+  },
+  "docs": {
+    "onThisPage": "On this page",
+    "editOnGithub": "Edit this page on GitHub",
+    "previous": "Previous",
+    "next": "Next",
+    "fallbackTitle": "Translation in progress",
+    "fallbackBody": "This page is not translated yet and is currently displayed in English.",
+    "categories": {
+      "guide": "Guides",
+      "advanced": "Architecture & VR",
+      "reference": "Reference"
+    }
+  },
+  "demo": {
+    "resetCamera": "Reset camera",
+    "toggleBackdrop": "Toggle 3D backdrop",
+    "showCode": "Code",
+    "hideCode": "Hide code",
+    "openFull": "Full view",
+    "copyCode": "Copy code",
+    "copied": "Copied!",
+    "loading": "Loading 3D scene...",
+    "dragHint": "Drag to orbit · Scroll to zoom",
+    "webglErrorTitle": "WebGL preview unavailable",
+    "webglErrorBody": "Your browser could not initialize a WebGL context for this demo. You can still inspect the full TypeScript source below."
+  },
+  "examples": {
+    "title": "Interactive 3D Examples",
+    "subtitle": "Purpose-built live scenes showcasing three-vr-ui {version} — from 2D Grid control decks to MSDF typography and virtual keyboards.",
+    "all": "All",
+    "categories": {
+      "layout": "Flexbox",
+      "grid": "2D Grid",
+      "typography": "Typography",
+      "interactivity": "Interactivity",
+      "keyboard": "Keyboard",
+      "styling": "Styling"
+    },
+    "openDemo": "Open interactive demo",
+    "backToGallery": "Back to all examples",
+    "sourceCode": "TypeScript Source",
+    "items": {
+      "hero-spatial-hud": {
+        "title": "Spatial HUD Dashboard",
+        "description": "Multi-panel floating VR interface with interactive tabs, live status badge, and smooth easing transitions."
+      },
+      "quick-start-card": {
+        "title": "Quick Start Panel",
+        "description": "Minimal glowing welcome card demonstrating FontLibrary.loadFont(), Block, Text, and update()."
+      },
+      "flexbox-media-bar": {
+        "title": "Flexbox Spatial Media Bar",
+        "description": "Horizontal spatial audio control bar showcasing contentDirection, justifyContent, alignItems, gap, and flexGrow."
+      },
+      "grid-control-deck": {
+        "title": "2D Grid Control Deck",
+        "description": "Smart VR cockpit built with display: 'grid', fractional tracks, column spans, and row/column gaps."
+      },
+      "states-switcher": {
+        "title": "Interactive States & Easings",
+        "description": "Three-mode selector panel powered by InteractionManager, setupState, setState, and Easings.easeInOutQuad."
+      },
+      "typography-badge": {
+        "title": "MSDF Typography & InlineBlock",
+        "description": "Crisp MSDF text alignment, kerning, letter spacing, and InlineBlock status badges flowing inline with text."
+      },
+      "spatial-keyboard": {
+        "title": "Spatial Virtual Keyboard",
+        "description": "Live search input paired with the modular three-vr-ui/keyboard component and real-time text updates."
+      },
+      "gradients-clip": {
+        "title": "Gradients, Borders & Clipping",
+        "description": "Visual card combining backgroundGradient, rounded borders, and hiddenOverflow clipping."
+      }
+    }
+  },
+  "footer": {
+    "license": "Released under the MIT License.",
+    "builtWith": "Built with Nuxt & three-vr-ui"
+  }
+}

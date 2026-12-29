@@ -1,0 +1,128 @@
+{
+  "site": {
+    "name": "three-vr-ui",
+    "tagline": "适用于 Three.js 的 3D 与 WebXR UI 库",
+    "description": "极简 TypeScript 库，用于在 Three.js 和 WebXR 场景中构建 3D Flexbox、2D Grid、MSDF 文本、交互状态与虚拟键盘。"
+  },
+  "nav": {
+    "docs": "文档",
+    "examples": "示例",
+    "api": "API 参考",
+    "search": "搜索文档...",
+    "github": "GitHub",
+    "npm": "npm",
+    "language": "语言",
+    "theme": "切换主题",
+    "menu": "打开菜单"
+  },
+  "hero": {
+    "title": "专为 VR UI 打造的库",
+    "subtitle": "在任意 Three.js 场景中直接构建清晰的 MSDF 文本、3D Flexbox、2D Grid 仪表盘、平滑状态过渡和虚拟键盘——零运行时依赖。",
+    "getStarted": "快速开始",
+    "exploreExamples": "在线 3D 示例",
+    "interactiveHint": "可交互 3D 画布 · 拖拽旋转视角 · 点击切换标签"
+  },
+  "home": {
+    "highlightsTitle": "为 90/120 FPS WebXR 而生",
+    "highlightsSubtitle": "现代 TypeScript 架构，兼顾清晰视觉、可预测布局与每帧零垃圾回收。",
+    "highlights": {
+      "layoutTitle": "3D Flexbox 与 2D Grid",
+      "layoutDesc": "两遍 O(N) 布局引擎，支持 Flexbox、CSS 风格 2D Grid 轨道（fr、auto、minmax）、跨格、间距、自适应尺寸与 InlineBlock。",
+      "perfTitle": "零 GC 与共面分层",
+      "perfDesc": "共享 Frame 几何体、TypedArray 复用 MSDF 文本缓冲区，以及分级 polygonOffset 彻底消除 z-fighting 与视差。",
+      "interactionTitle": "桌面与 WebXR 开箱即用",
+      "interactionDesc": "内置 InteractionManager 支持指针、触控与 XR 射线，配合 Easings 平滑过渡与隔离的 UIContext。",
+      "keyboardTitle": "模块化虚拟键盘",
+      "keyboardDesc": "支持 Tree-shaking 的 three-vr-ui/keyboard 子路径，内置可扩展多语言键位映射与自定义图标。",
+      "colorTitle": "Three.js r152+ 色彩管理",
+      "colorDesc": "面向颜色、渐变、边框与纹理的精确 sRGB 输出，且零外部运行时依赖。",
+      "aiTitle": "面向 AI 编程助手优化",
+      "aiDesc": "内置 llms.txt 与官方 Agent Skill，让 AI 助手开箱即写出准确的 three-vr-ui 代码。"
+    },
+    "installTitle": "几秒钟即可上手",
+    "installSubtitle": "安装 three-vr-ui 与 three（>= 0.160.0），立即渲染你的第一个空间面板。",
+    "featuredTitle": "交互式 3D 演示",
+    "featuredSubtitle": "所有示例均使用 three-vr-ui {version} 在 WebGL 中实时运行。可查看完整源码或进入示例库。",
+    "viewAllExamples": "查看全部示例"
+  },
+  "docs": {
+    "onThisPage": "本页目录",
+    "editOnGithub": "在 GitHub 上编辑此页",
+    "previous": "上一篇",
+    "next": "下一篇",
+    "fallbackTitle": "翻译进行中",
+    "fallbackBody": "此页面尚未完成翻译，当前以英文显示。",
+    "categories": {
+      "guide": "指南",
+      "advanced": "架构与 VR",
+      "reference": "参考"
+    }
+  },
+  "demo": {
+    "resetCamera": "重置视角",
+    "toggleBackdrop": "切换 3D 背景",
+    "showCode": "代码",
+    "hideCode": "隐藏代码",
+    "openFull": "全屏查看",
+    "copyCode": "复制代码",
+    "copied": "已复制！",
+    "loading": "正在加载 3D 场景...",
+    "dragHint": "拖拽旋转 · 滚轮缩放",
+    "webglErrorTitle": "WebGL 预览不可用",
+    "webglErrorBody": "当前浏览器无法为此演示初始化 WebGL 上下文，但你仍可在下方查看完整 TypeScript 源码。"
+  },
+  "examples": {
+    "title": "交互式 3D 示例",
+    "subtitle": "专为文档打造的 three-vr-ui {version} 实时场景——涵盖 2D Grid 控制台、MSDF 排版与空间虚拟键盘。",
+    "all": "全部",
+    "categories": {
+      "layout": "Flexbox",
+      "grid": "2D Grid",
+      "typography": "排版",
+      "interactivity": "交互",
+      "keyboard": "键盘",
+      "styling": "样式"
+    },
+    "openDemo": "打开交互演示",
+    "backToGallery": "返回全部示例",
+    "sourceCode": "TypeScript 源码",
+    "items": {
+      "hero-spatial-hud": {
+        "title": "空间 HUD 仪表盘",
+        "description": "多面板悬浮 VR 界面，包含可交互标签页、实时状态徽章与平滑缓动过渡。"
+      },
+      "quick-start-card": {
+        "title": "快速入门面板",
+        "description": "极简欢迎卡片，演示 FontLibrary.loadFont()、Block、Text 与 update()。"
+      },
+      "flexbox-media-bar": {
+        "title": "Flexbox 空间媒体栏",
+        "description": "横向空间音频控制条，展示 contentDirection、justifyContent、alignItems、gap 与 flexGrow。"
+      },
+      "grid-control-deck": {
+        "title": "2D Grid 控制台",
+        "description": "使用 display: 'grid'、比例轨道、跨列卡片与行列间距构建的 VR 控制面板。"
+      },
+      "states-switcher": {
+        "title": "交互状态与缓动动画",
+        "description": "基于 InteractionManager、setupState、setState 与 Easings.easeInOutQuad 的三模式切换器。"
+      },
+      "typography-badge": {
+        "title": "MSDF 排版与 InlineBlock",
+        "description": "清晰的 MSDF 文本对齐、字距微调与行内 InlineBlock 状态徽章组合展示。"
+      },
+      "spatial-keyboard": {
+        "title": "空间虚拟键盘",
+        "description": "实时搜索输入框与模块化 three-vr-ui/keyboard 虚拟键盘联动演示。"
+      },
+      "gradients-clip": {
+        "title": "渐变、边框与裁剪",
+        "description": "结合 backgroundGradient、圆角边框与 hiddenOverflow 溢出裁剪的视觉卡片。"
+      }
+    }
+  },
+  "footer": {
+    "license": "基于 MIT 许可证发布。",
+    "builtWith": "使用 Nuxt 与 three-vr-ui 构建"
+  }
+}
